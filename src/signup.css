@@ -1,0 +1,103 @@
+/* General container */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #eeefec;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+}
+
+
+.error-text {
+  color: red;
+  font-size: 0.85em;
+  margin-top: 4px;
+}
+
+
+/* Form box */
+.signup-form {
+  background: #e5dbdb;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 380px;
+  text-align: center;
+}
+
+/* Title */
+.signup-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Input fields */
+.form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #5f8f6a;
+}
+
+/* Sign up button */
+.signup-btn-main {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #8b9f90;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.signup-btn-main:hover {
+  background: #1e7e34;
+}
+
+/* Link to sign in */
+.signin-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signin-btn-link {
+  background: none;
+  border: none;
+  color: #f7672e;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+}
+
+.signin-btn-link:hover {
+  text-decoration: underline;
+}
